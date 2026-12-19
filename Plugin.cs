@@ -16,6 +16,7 @@ public class SaS2SkipIntro : BasePlugin
     internal static SaS2SkipIntro Instance;
 
     internal static ConfigEntry<bool> Enabled;
+    internal static ConfigEntry<bool> SkipMainMenuIntro;
 
     private FileSystemWatcher _configWatcher;
     private Timer _debounceTimer;
@@ -26,6 +27,9 @@ public class SaS2SkipIntro : BasePlugin
 
         Enabled = Config.Bind("General", "Enabled", true,
             "Skip the logo sequence and open the Press Start menu as soon as loading finishes. Takes effect on the next launch.");
+
+        SkipMainMenuIntro = Config.Bind("General", "Skip Main Menu Intro", true,
+            "Skip the logo animation when returning to the main menu from in game.");
 
         StartConfigWatcher();
 
@@ -88,6 +92,7 @@ public class SaS2SkipIntro : BasePlugin
     private static void TryRegisterModOptions()
     {
         SaS2ModOptions.SaS2ModOptions.RegisterConfig(Enabled, "SkipIntro", "General", "Skip Intro", 1);
+        SaS2ModOptions.SaS2ModOptions.RegisterConfig(SkipMainMenuIntro, "SkipIntro", "General", "Skip Main Menu Intro", 2);
     }
 
     public override bool Unload()

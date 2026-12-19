@@ -5,7 +5,7 @@
         <AssemblyName>amione.SaS2SkipIntro</AssemblyName>
         <Product>SaS2SkipIntro</Product>
         <ProductDescription>Skips the startup logo sequence and opens the Press Start menu in Salt and Sacrifice</ProductDescription>
-        <Version>1.0.0</Version>
+        <Version>1.1.0</Version>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
         <LangVersion>latest</LangVersion>
         <RestoreAdditionalProjectSources>

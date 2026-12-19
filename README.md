@@ -13,6 +13,8 @@ menu map and assets are available.
 
 - Skip Intro (default on): open the Press Start menu as soon as loading finishes instead of
   waiting for the logo sequence. Takes effect on the next launch.
+- Skip Main Menu Intro (default on): show the finished logo at once when returning to the main menu
+  from in game.
 
 Settings live in Mod Options under the SkipIntro tab, or in
 `BepInEx/config/amione.SaS2SkipIntro.cfg`.
